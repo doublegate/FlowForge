@@ -48,7 +48,7 @@
     "js-yaml": "^4.3.2",
     "jsonwebtoken": "^9.0.3",
     "lru-cache": "^10.4.3",
-    "mongoose": "^8.24.7",
+    "mongoose": "^8.24.10",
     "morgan": "^1.12.1",
     "node-cron": "^4.6.0",
     "openai": "^4.104.0",
